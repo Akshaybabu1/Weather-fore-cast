@@ -1,0 +1,101 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  background: linear-gradient(to right, #4facfe, #00f2fe);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.weather-app {
+  background: #ffffffcc;
+  padding: 20px;
+  border-radius: 16px;
+  width: 350px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+  text-align: center;
+}
+
+header {
+  margin-bottom: 20px;
+}
+
+header h1 {
+  font-size: 1.8rem;
+  margin-bottom: 10px;
+}
+
+header form {
+  display: flex;
+  justify-content: center;
+}
+
+header input {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  outline: none;
+  flex: 1;
+}
+
+header button {
+  padding: 8px 12px;
+  margin-left: 5px;
+  border: none;
+  background: #4facfe;
+  color: #fff;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+header button:hover {
+  background: #00c6ff;
+}
+
+.weather-card {
+  margin: 20px 0;
+  background: #f1f9ff;
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.weather-card h2 {
+  font-size: 1.5rem;
+  margin-bottom: 5px;
+}
+
+.weather-card .date {
+  color: #555;
+  margin-bottom: 10px;
+}
+
+.weather-card .temp {
+  font-size: 3rem;
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+.weather-card .condition {
+  font-size: 1.2rem;
+  color: #333;
+}
+
+.error {
+  color: red;
+  font-weight: bold;
+  margin-top: 20px;
+}
+
+.name {
+  position: fixed;
+  top: 10px;
+  left: 10px;
+}
